@@ -1,0 +1,6 @@
+{
+  "name": "Qubora",
+  "description": "Qubora — Discover. Download. Enjoy. A unified digital marketplace for applications, games, Web3 tools, and the Qubora Christmas Community Grant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

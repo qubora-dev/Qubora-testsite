@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --qubora-bg: #0A0A0E;
+    --qubora-surface: #15131F;
+    --qubora-glass: #2A2D34;
+    --qubora-purple: #7A5CFF;
+    --qubora-silver: #A7ADB8;
+    --qubora-white: #F7F8FA;
+  }
+
+  html {
+    background-color: #0A0A0E;
+    color: #F7F8FA;
+    font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Plus Jakarta Sans", "Manrope", sans-serif;
+  }
+
+  .font-editorial {
+    font-family: "Cormorant Garamond", Georgia, serif;
+  }
+}
+
+.metallic-text {
+  background: linear-gradient(135deg, #F7F8FA 0%, #D8DCE3 45%, #A7ADB8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.qubora-glass {
+  background: rgba(21, 19, 31, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.hairline-border {
+  border: 1px solid rgba(247, 248, 250, 0.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom subtle dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0E;
+}
+::-webkit-scrollbar-thumb {
+  background: #2A2D34;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3B3F4A;
+}
